@@ -29,7 +29,7 @@ func main() {
 	// A whole passage, with its book.chapter reference
 	e := aurelio.Random()
 	fmt.Printf("%s (%s)\n", e.Text(aurelio.AncientGreek), e.Ref)
-	// Ἔνδον σκάπτε· ἔνδον ἡ πηγὴ τοῦ ἀγαθοῦ … (7.59)
+	// Ἔνδον σκάπτε, ἔνδον ἡ πηγὴ τοῦ ἀγαθοῦ … (7.59)
 }
 ```
 
@@ -37,7 +37,7 @@ All passages are exported in `aurelio.Quotes`.
 
 ## Sources
 
-The Greek is the original text of the *Meditations*. The English and Italian renderings are free translations.
+The Greek follows I. H. Leopold's edition (Oxford, 1908), as published by the [Perseus Digital Library](https://github.com/PerseusDL/canonical-greekLit/tree/master/data/tlg0562/tlg001). The English and Italian translations are original, made directly from the Greek.
 
 ## License
 
