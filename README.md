@@ -1,0 +1,44 @@
+# aurelio
+
+[![Go Reference](https://pkg.go.dev/badge/github.com/devmarcocrotti/aurelio.svg)](https://pkg.go.dev/github.com/devmarcocrotti/aurelio)
+
+Random quotes from Marcus Aurelius' *Meditations* in English (default), Italian and Ancient Greek.
+
+## Install
+
+```sh
+go get github.com/devmarcocrotti/aurelio
+```
+
+## Usage
+
+```go
+package main
+
+import (
+	"fmt"
+
+	"github.com/devmarcocrotti/aurelio"
+)
+
+func main() {
+	fmt.Println(aurelio.Quote(aurelio.English))      // English is the zero value of Lang, so it's the default
+	fmt.Println(aurelio.Quote(aurelio.Italian))
+	fmt.Println(aurelio.Quote(aurelio.AncientGreek))
+
+	// A whole passage, with its book.chapter reference
+	e := aurelio.Random()
+	fmt.Printf("%s (%s)\n", e.Text(aurelio.AncientGreek), e.Ref)
+	// Ἔνδον σκάπτε· ἔνδον ἡ πηγὴ τοῦ ἀγαθοῦ … (7.59)
+}
+```
+
+All passages are exported in `aurelio.Quotes`.
+
+## Sources
+
+The Greek is the original text of the *Meditations*. The English and Italian renderings are free translations.
+
+## License
+
+[MIT](LICENSE)
